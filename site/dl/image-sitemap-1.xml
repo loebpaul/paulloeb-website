@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--generator='jetpack-16.5.2'-->
+<!--Jetpack_Sitemap_Buffer_Image_XMLWriter-->
+<?xml-stylesheet type="text/css" href="//paulloeb.net/dl/wp-content/plugins/jetpack/modules/sitemaps/sitemap.css?ver=c20597f8bd49334d614e8d0acfbf5b26"?>
+<?xml-stylesheet type="text/css" href="//paulloeb.net/dl/?jetpack-sitemap=sitemap-labels.css"?>
+<urlset xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+ <url>
+  <loc>https://paulloeb.net/dl/hello/</loc>
+  <lastmod>2013-09-29T05:32:12Z</lastmod>
+  <image:image>
+   <image:loc>https://paulloeb.net/dl/wp-content/uploads/2013/09/paul-loeb.jpg</image:loc>
+  </image:image>
+ </url>
+</urlset>

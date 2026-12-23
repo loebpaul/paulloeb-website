@@ -1,0 +1,22 @@
+body {
+  margin: 0;
+  color: #172321;
+  background: #f4f6f3;
+  font: 1rem/1.55 system-ui, sans-serif;
+}
+
+main {
+  max-width: 38rem;
+  margin: 0 auto;
+  padding: clamp(2rem, 8vw, 6rem) 1.25rem;
+}
+
+h1 {
+  font-size: clamp(1.6rem, 5vw, 2.6rem);
+  line-height: 1.18;
+}
+
+a {
+  color: #215448;
+  text-underline-offset: 0.2em;
+}

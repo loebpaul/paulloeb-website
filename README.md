@@ -17,3 +17,14 @@ Check both site hostnames, the social image and robots file, and the redirects f
 ## Analytics
 
 Google Analytics collects pageviews and `studio_*` events on the public site. The Events report shows which studio areas visitors open and which interactions they use. Events for selections and links include the public item label in `studio_item`. Local previews skip collection.
+
+## Legacy links
+
+Keep the redirects in `site/_redirects` with the static site. The music archive
+also has static track pages and a Pages Function for the old
+`/dl/index.php?page_id=81` format and track search. The track pages preserve
+the credits. The original WordPress download forms were unavailable at migration.
+
+After deploying, check `/dl/`, `/dl/hello/`, `/dl/index.php?page_id=81`,
+`/dl/after-math-free-download/`, `/now/`, `/madworld/`, `/confirm/`, and
+`/thanks/`.
