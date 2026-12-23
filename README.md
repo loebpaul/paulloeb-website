@@ -8,7 +8,11 @@ Run `python3 -m http.server 8000 --directory site` and open [the local preview](
 
 ## Deploy
 
-Run the [Deploy to SiteGround workflow](https://github.com/loebpaul/paulloeb-website/actions/workflows/deploy.yml) from the revision to publish. The workflow verifies and syncs `site/` to the SiteGround origin. Cloudflare proxies the public domain.
+The Cloudflare Pages project is `paulloeb`, with `main` as its production branch. Use an authenticated Wrangler session for the account that owns the `paulloeb.net` zone.
+
+Run `node --test` before deployment. To preview a change, run `wrangler pages deploy site --project-name paulloeb --branch preview`. After checking the preview, run `wrangler pages deploy site --project-name paulloeb --branch main --commit-hash REVISION` with the immutable Git revision you verified.
+
+Check both site hostnames, the social image and robots file, and the redirects from loebnet.com and paulericloeb.com.
 
 ## Analytics
 
