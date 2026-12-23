@@ -1,3 +1,14 @@
-# Preserve the Really Cute Cats link previously served by SiteGround.
+# Public links previously served by SiteGround.
 /dl https://www.reallycutecats.com/?pl 301
 /dl/ https://www.reallycutecats.com/?pl 301
+/dl/hello https://www.reallycutecats.com/?pldlhello 301
+/dl/hello/ https://www.reallycutecats.com/?pldlhello 301
+/now https://www.reallycutecats.com/ 302
+/now/ https://www.reallycutecats.com/ 302
+/now/index.php https://www.reallycutecats.com/ 302
+/madworld /?madworld 302
+/madworld/ /?madworld 302
+/madworld/index.php /?madworld 302
+/confirm/index.php /confirm/ 301
+/thanks/index.php /thanks/ 301
+/dl/wp-sitemap.xml /dl/sitemap.xml 301

@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "include": [
+    "/dl/index.php",
+    "/dl/index.php/*"
+  ],
+  "exclude": []
+}
