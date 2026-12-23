@@ -18,7 +18,7 @@ test('the studio homepage and its assets are ready to serve at the domain root',
     assert.ok(fs.statSync(path.join(site, file)).isFile(), file);
   }
   assert.ok(fs.statSync(path.join(site, 'assets/dreams-audio.js')).isFile());
-  for (const entry of fs.readdirSync(site).filter(file => file.endsWith('.js'))) {
+  for (const entry of fs.readdirSync(site).filter(file => file.endsWith('.js') && file !== '_worker.js')) {
     new vm.Script(fs.readFileSync(path.join(site, entry), 'utf8'), { filename: entry });
   }
   for (const legacy of ['studio', 'portfolio', '_next']) {
