@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Finance Dashboard</title>
+	<style type="text/css">
+		body{background:#000;margin:0;padding:0;}
+	</style>
+</head>
+<body>
+	<div><!--
+		<div style="float:left;width:450px;">
+			<iframe width="450" height="200" src="https://s.tradingview.com/dailyfx/widgetembed/?symbol=FX_IDC%3AXAUUSD&interval=D&hidesidetoolbar=0&symboledit=1&saveimage=1&toolbarbg=f4f7f9&studies=&hideideas=1&theme=Black&timezone=exchange&studies_overrides=%7B%7D&overrides=%7B%7D&enabled_features=%5B%5D&disabled_features=%5B%5D&locale=en&utm_source=www.dailyfx.com&utm_medium=widget&utm_campaign=chart&utm_term=FX_IDC%3AXAUUSD">
+			</iframe> <!-- Gold ->
+			<br>			<iframe width="450" height="200" src="https://s.tradingview.com/dailyfx/widgetembed/?symbol=FX_IDC%3AUSDJPY&interval=D&hidesidetoolbar=0&symboledit=1&saveimage=1&toolbarbg=f4f7f9&studies=&hideideas=1&theme=Black&timezone=exchange&studies_overrides=%7B%7D&overrides=%7B%7D&enabled_features=%5B%5D&disabled_features=%5B%5D&locale=en&utm_source=www.dailyfx.com&utm_medium=widget&utm_campaign=chart&utm_term=FX_IDC%3AUSDJPY"></iframe> <!-- USD/JPY ->		
+			<br>	
+			<iframe width="450" height="200" src="https://s.tradingview.com/dailyfx/widgetembed/?symbol=FX_IDC%3AGBPUSD&interval=D&hidesidetoolbar=0&symboledit=1&saveimage=1&toolbarbg=f4f7f9&studies=&hideideas=1&theme=Black&timezone=exchange&studies_overrides=%7B%7D&overrides=%7B%7D&enabled_features=%5B%5D&disabled_features=%5B%5D&locale=en">
+			</iframe> <!-- GBP/USD ->		
+			<br>
+			<iframe width="450" height="200" src="https://s.tradingview.com/dailyfx/widgetembed/?symbol=TVC%3AUSOIL&interval=D&hidesidetoolbar=0&symboledit=1&saveimage=1&toolbarbg=f4f7f9&studies=&hideideas=1&theme=Black&timezone=exchange&studies_overrides=%7B%7D&overrides=%7B%7D&enabled_features=%5B%5D&disabled_features=%5B%5D&locale=en">
+			</iframe> <!-- Oil ->				
+		</div> -->
+		<div style="float:left;width:450px;">
+			<iframe width="450" height="200" src="https://s.tradingview.com/dailyfx/widgetembed/?symbol=FX_IDC%3AXAUUSD&interval=5&hidesidetoolbar=0&symboledit=1&saveimage=1&toolbarbg=f4f7f9&studies=&hideideas=1&theme=Black&timezone=exchange&studies_overrides=%7B%7D&overrides=%7B%7D&enabled_features=%5B%5D&disabled_features=%5B%5D&locale=en&utm_source=www.dailyfx.com&utm_medium=widget&utm_campaign=chart&utm_term=FX_IDC%3AXAUUSD">
+			</iframe> <!-- Gold -->
+			<br>			<iframe width="450" height="200" src="https://s.tradingview.com/dailyfx/widgetembed/?symbol=FX_IDC%3AUSDJPY&interval=5&hidesidetoolbar=0&symboledit=1&saveimage=1&toolbarbg=f4f7f9&studies=&hideideas=1&theme=Black&timezone=exchange&studies_overrides=%7B%7D&overrides=%7B%7D&enabled_features=%5B%5D&disabled_features=%5B%5D&locale=en&utm_source=www.dailyfx.com&utm_medium=widget&utm_campaign=chart&utm_term=FX_IDC%3AUSDJPY"></iframe> <!-- USD/JPY -->		
+			<br>	
+			<iframe width="450" height="200" src="https://s.tradingview.com/dailyfx/widgetembed/?symbol=FX_IDC%3AGBPUSD&interval=5&hidesidetoolbar=0&symboledit=1&saveimage=1&toolbarbg=f4f7f9&studies=&hideideas=1&theme=Black&timezone=exchange&studies_overrides=%7B%7D&overrides=%7B%7D&enabled_features=%5B%5D&disabled_features=%5B%5D&locale=en">
+			</iframe> <!-- GBP/USD -->				
+			<br>
+			<iframe width="450" height="200" src="https://s.tradingview.com/dailyfx/widgetembed/?symbol=TVC%3AUSOIL&interval=5&hidesidetoolbar=0&symboledit=1&saveimage=1&toolbarbg=f4f7f9&studies=&hideideas=1&theme=Black&timezone=exchange&studies_overrides=%7B%7D&overrides=%7B%7D&enabled_features=%5B%5D&disabled_features=%5B%5D&locale=en">
+			</iframe> <!-- Oil -->		
+		</div>
+		<div style="float:left;padding-left:20px;">          
+			<iframe name="worldmarkets" id="worldmarkets" width="650" height="530" src="http://money.cnn.com/data/world_markets/asia/">
+			</iframe> <!-- World Markets -->						
+		</div>                                        
+	</div>
+	<script type="text/javascript">
+		window.setInterval("reloadIFrame();", 180000);
+		function reloadIFrame() {
+			var frame = document.getElementById("worldmarkets");
+            frame.src = frame.src;
+		}
+	</script>
+</body>
+</html>
