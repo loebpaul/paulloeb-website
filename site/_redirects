@@ -1,0 +1,3 @@
+# Preserve the Really Cute Cats link previously served by SiteGround.
+/dl https://www.reallycutecats.com/?pl 301
+/dl/ https://www.reallycutecats.com/?pl 301
