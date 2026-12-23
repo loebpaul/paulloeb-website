@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Finance Dashboard</title>
+  <style>
+    body { background: #000; color: #fff; margin: 0; font: 1rem/1.5 system-ui, sans-serif; }
+    main { display: flex; flex-wrap: wrap; align-items: start; gap: 1rem; padding: 0.5rem; }
+    .charts { display: grid; gap: 0.3rem; width: min(100%, 450px); }
+    iframe { display: block; border: 0; width: 100%; }
+    a { color: #fff; }
+    @media (min-width: 38rem) { .charts { order: -1; } }
+  </style>
+</head>
+<body>
+  <main>
+    <a href="https://www.cnn.com/markets" target="_blank" rel="noopener noreferrer">World markets on CNN</a>
+    <div class="charts" aria-label="Market charts">
+      <iframe src="https://s.tradingview.com/dailyfx/widgetembed/?symbol=FX_IDC%3AXAUUSD&interval=5&hidesidetoolbar=0&symboledit=1&saveimage=1&toolbarbg=f4f7f9&studies=&hideideas=1&theme=Black&timezone=exchange&studies_overrides=%7B%7D&overrides=%7B%7D&enabled_features=%5B%5D&disabled_features=%5B%5D&locale=en&utm_source=www.dailyfx.com&utm_medium=widget&utm_campaign=chart&utm_term=FX_IDC%3AXAUUSD" title="Gold" width="450" height="200"></iframe>
+      <iframe src="https://s.tradingview.com/dailyfx/widgetembed/?symbol=FX_IDC%3AUSDJPY&interval=5&hidesidetoolbar=0&symboledit=1&saveimage=1&toolbarbg=f4f7f9&studies=&hideideas=1&theme=Black&timezone=exchange&studies_overrides=%7B%7D&overrides=%7B%7D&enabled_features=%5B%5D&disabled_features=%5B%5D&locale=en&utm_source=www.dailyfx.com&utm_medium=widget&utm_campaign=chart&utm_term=FX_IDC%3AUSDJPY" title="U.S. dollar / Japanese yen" width="450" height="200"></iframe>
+      <iframe src="https://s.tradingview.com/dailyfx/widgetembed/?symbol=FX_IDC%3AGBPUSD&interval=5&hidesidetoolbar=0&symboledit=1&saveimage=1&toolbarbg=f4f7f9&studies=&hideideas=1&theme=Black&timezone=exchange&studies_overrides=%7B%7D&overrides=%7B%7D&enabled_features=%5B%5D&disabled_features=%5B%5D&locale=en" title="British pound / U.S. dollar" width="450" height="200"></iframe>
+      <iframe src="https://s.tradingview.com/dailyfx/widgetembed/?symbol=TVC%3AUSOIL&interval=5&hidesidetoolbar=0&symboledit=1&saveimage=1&toolbarbg=f4f7f9&studies=&hideideas=1&theme=Black&timezone=exchange&studies_overrides=%7B%7D&overrides=%7B%7D&enabled_features=%5B%5D&disabled_features=%5B%5D&locale=en" title="Crude oil" width="450" height="200"></iframe>
+    </div>
+  </main>
+</body>
+</html>

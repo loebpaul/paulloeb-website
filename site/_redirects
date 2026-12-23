@@ -12,3 +12,13 @@
 /confirm/index.php /confirm/ 301
 /thanks/index.php /thanks/ 301
 /dl/wp-sitemap.xml /dl/sitemap.xml 301
+
+/tff /?tff 302
+/tff/ /?tff 302
+/tff/index.php /?tff 302
+/dl/feed /dl/posts.xml 200
+/dl/feed/ /dl/posts.xml 200
+/dl/comments/feed /dl/comments.xml 200
+/dl/comments/feed/ /dl/comments.xml 200
+/dl/:page/feed /dl/:page/comments.xml 200
+/dl/:page/feed/ /dl/:page/comments.xml 200
